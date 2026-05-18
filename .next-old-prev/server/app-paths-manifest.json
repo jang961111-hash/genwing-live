@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/room/[code]/quiz/route": "app/api/room/[code]/quiz/route.js",
+  "/api/room/[code]/stream/route": "app/api/room/[code]/stream/route.js",
+  "/api/room/[code]/join/route": "app/api/room/[code]/join/route.js",
+  "/api/room/[code]/match/route": "app/api/room/[code]/match/route.js",
+  "/page": "app/page.js",
+  "/r/[code]/host/page": "app/r/[code]/host/page.js",
+  "/r/[code]/page": "app/r/[code]/page.js"
+}
