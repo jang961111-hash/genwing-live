@@ -266,6 +266,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="py-12 px-6 text-center text-wing-100/40 text-xs border-t border-white/5">
         <p className="text-base mb-1">🪶 GenWing Live</p>
+        <p className="text-amber-400/80 font-bold mb-2">Hackathon Prototype Demo</p>
         <p>Built for the AI-native generation. 🍗 Powered by chicken tenders.</p>
         <p className="mt-3">Genspark Meetup Seoul Hackathon · 2026</p>
       </footer>

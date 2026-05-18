@@ -40,8 +40,10 @@ This project was my first attempt to use Genspark OpenClaw for ideation, prototy
 - PWA and metadata optimization concept
 
 ## Project Status
-Hackathon prototype — currently being documented and prepared for portfolio/GitHub publication.
-The original live demo was deployed temporarily during the hackathon using Cloudflare quick tunnel.
+- 이 프로젝트는 Genspark Meetup Hackathon에서 제작한 프로토타입입니다.
+- 로컬 환경에서는 실시간 방/참가자 데모가 작동합니다.
+- 현재 버전은 인메모리 저장소와 SSE 기반이므로 Vercel 같은 서버리스 환경에서는 실시간 멀티유저 기능이 제한될 수 있습니다.
+- 포트폴리오용 공개 데모로 배포할 수 있으며, 실제 서비스화를 위해서는 Redis/Supabase 같은 외부 DB와 Pusher/Supabase Realtime 같은 실시간 통신 서비스 도입이 필요합니다.
 
 ## Portfolio
 https://jang961111-hash.github.io/
