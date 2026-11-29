@@ -297,7 +297,7 @@ export default function HostPage() {
               <div className="text-5xl md:text-6xl mb-3">🎉</div>
               <h2 className="text-2xl md:text-3xl font-black mb-2">데모 시연 완료!</h2>
               <p className="text-wing-100/70 text-sm md:text-base mb-6 leading-relaxed">
-                30초 안에 8명이 입장하고, AI가 공통 관심사로 매칭하고,
+                30초 안에 8명이 입장하고, 공통 관심사로 짝을 맞추고,
                 아이스브레이커 질문까지 만들어주는 — 이게 GenWing Live입니다.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -534,7 +534,7 @@ function ParticipantsGrid({
         <div className="grid grid-cols-3 gap-2 md:gap-4 max-w-2xl text-xs md:text-sm text-wing-100/50 px-4">
           <Hint emoji="📱" title="QR 스캔" desc="폰 카메라로 좌측 코드 인식" />
           <Hint emoji="✍️" title="30초 프로필" desc="이름·관심사·TMI 입력" />
-          <Hint emoji="💫" title="AI 매칭" desc="공통점 기반 페어 추천" />
+          <Hint emoji="💫" title="관심사 매칭" desc="공통점 기반 짝 추천" />
         </div>
       </motion.div>
     );

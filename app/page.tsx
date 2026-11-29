@@ -50,7 +50,7 @@ export default function Home() {
             transition={{ delay: 0.6 }}
             className="text-wing-100/50 mt-2 text-sm md:text-base"
           >
-            해커톤·밋업·강연에서 처음 만난 사람들끼리, AI가 도와주는 실시간 네트워킹 게임
+            해커톤, 밋업, 강연에서 처음 만난 사람들끼리 첫 대화를 돕는 실시간 네트워킹 게임
           </motion.p>
         </div>
 
@@ -126,9 +126,9 @@ export default function Home() {
         </h2>
         <p className="text-wing-100/70 text-lg leading-relaxed max-w-3xl">
           GenWing Live는 해커톤, 밋업, 워크숍 등 오프라인 행사에서 사용할 수 있는
-          <strong className="text-white"> 실시간 AI 네트워킹 게임</strong>입니다.
+          <strong className="text-white"> 실시간 네트워킹 게임</strong>입니다.
           참가자는 QR이나 링크로 접속해 30초 만에 자기소개를 입력하고,
-          AI가 공통 관심사를 찾아 어색함을 줄여주는 게임을 시작합니다.
+          공통 관심사를 찾아 어색함을 줄여 주는 게임을 시작합니다.
         </p>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5 mt-8 md:mt-12">
@@ -140,12 +140,12 @@ export default function Home() {
           <Feature
             emoji="💫"
             title="Wing Match"
-            desc="AI가 공통 관심사 기반으로 오늘 꼭 만나야 할 사람을 추천"
+            desc="관심사가 겹치는 정도를 점수로 매겨 오늘 만나 볼 사람을 추천"
           />
           <Feature
             emoji="🪶"
-            title="AI Icebreaker"
-            desc="추천된 페어에게 한국어 대화 시작 질문 자동 생성"
+            title="Icebreaker"
+            desc="추천된 짝의 공통 관심사를 넣은 대화 시작 문장 제안"
           />
         </div>
       </section>
@@ -182,8 +182,8 @@ export default function Home() {
           />
           <Step
             n={5}
-            title="💫 Wing Match — AI가 매칭"
-            body="공통 관심사 점수 + 만나고 싶은 사람 텍스트 매칭으로 베스트 페어 자동 선정. AI가 한국어 아이스브레이커 질문까지 만들어줍니다."
+            title="💫 Wing Match, 관심사로 매칭"
+            body="공통 관심사 점수 + 만나고 싶은 사람 텍스트 매칭으로 베스트 페어 자동 선정. 공통 관심사를 넣은 아이스브레이커 문장도 제안합니다."
           />
           <Step
             n={6}
