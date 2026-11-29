@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "GenWing Live — Your AI networking wingman",
   description:
-    "해커톤·밋업·강연에서 처음 만난 사람들끼리 30초 만에 대화를 시작하는 실시간 AI 네트워킹 게임.",
+    "해커톤·밋업·강연에서 처음 만난 사람들끼리 30초 만에 대화를 시작하는 실시간 네트워킹 게임.",
   keywords: ["네트워킹", "해커톤", "AI", "아이스브레이커", "GenWing", "Genspark"],
   icons: {
     icon: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   manifest: "/manifest.webmanifest",
   openGraph: {
     title: "GenWing Live — Your AI networking wingman",
-    description: "행사에서 처음 만난 사람들끼리 30초 만에 대화 시작 — 실시간 AI 네트워킹 게임.",
+    description: "행사에서 처음 만난 사람들끼리 30초 만에 대화 시작 — 실시간 네트워킹 게임.",
     images: [
       {
         url: "/brand/og-banner.jpg",
